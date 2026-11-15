@@ -1,0 +1,16 @@
+# Architecture Decision Log (ADL)
+
+The log of the decisions that change the design. Write one line for each decision. The format is in the rule architecture-decision-log of maya-agent-kit.
+
+The commit ID of each entry below is the last commit of voice_code at the time of the decision. This repository did not exist then.
+
+- 20261114-01 Nestor 40d86ef1d4e4 Persona DB stores voice fingerprints, with or without metadata, and one voice sample for each fingerprint
+- 20261114-02 Nestor 40d86ef1d4e4 A web page of the service lets the owner play the samples and edit the metadata
+- 20261114-03 Nestor 40d86ef1d4e4 A client gets the metadata of an identity with a fingerprint
+- 20261114-04 Nestor 40d86ef1d4e4 The storage is files, with separate files for each identity
+- 20261114-05 Nestor 40d86ef1d4e4 The data is not encrypted
+- 20261115-01 Nestor 40d86ef1d4e4 Persona DB matches the fingerprints and owns the threshold
+- 20261115-02 Nestor 40d86ef1d4e4 Each fingerprint carries the ID of its model; a match uses only fingerprints of the same model
+- 20261115-03 Nestor 40d86ef1d4e4 The API has identify, create, add sample, list, read, set metadata, read sample, merge and delete
+- 20261115-04 Nestor 40d86ef1d4e4 An identity keeps a limited number of samples
+- 20261115-05 Nestor 40d86ef1d4e4 Persona DB is its own project and repository, with the service variant of the SDD
