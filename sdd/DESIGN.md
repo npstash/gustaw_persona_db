@@ -10,7 +10,7 @@ Persona DB stores voice fingerprints and the data about the person of each one. 
 
 ## 2. Architectural drivers
 
-- Functional requirements: section 6. This project has no SRS.
+- Functional requirements: none. This project has no SRS.
 - Quality attributes: none defined. This project has no QAS.
 - Constraints:
   - A few hundred identities at most. File storage is sufficient.
