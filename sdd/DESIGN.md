@@ -52,7 +52,9 @@ flowchart TD
 
 ## 6. Interfaces
 
-### 6.1 HTTP API
+### 6.1 Container interfaces
+
+#### 6.1.1 HTTP API
 
 HTTP on SERVICE_HOST (`127.0.0.1`), port SERVICE_PORT (38446). No authentication. JSON bodies, except the audio.
 
@@ -67,7 +69,7 @@ HTTP on SERVICE_HOST (`127.0.0.1`), port SERVICE_PORT (38446). No authentication
 | `GET /identities/{id}/samples/{sample}` | The audio of one sample. |
 | `POST /identities/{id}/merge` | Body: `other` (identity ID). Moves the samples and fingerprints of `other` into this identity and deletes `other`. |
 | `DELETE /identities/{id}` | Deletes the identity with its files. |
-| `GET /` | The review web page (section 6.2). |
+| `GET /` | The review web page (section 6.1.2). |
 | Errors | `400` for a bad request, `404` for an unknown identity or sample. |
 
 Rules:
@@ -78,13 +80,17 @@ Rules:
 - An identity can have no metadata. Such an identity is a voice that nobody reviewed yet.
 - The service does not make fingerprints. It has no speech model.
 
-### 6.2 Review web page
+#### 6.1.2 Review web page
 
 - The page lists the identities. Identities with no metadata come first.
 - The owner plays each sample of an identity.
 - The owner edits the name and the free fields of an identity.
 - The owner merges two identities of one person.
 - The owner deletes an identity.
+
+### 6.2 Component interfaces
+
+**MISSING:** the components are not designed yet (section 5).
 
 ## 7. Key flows
 

@@ -6,7 +6,7 @@ Open work and open issues. Check an item when its work is committed. The steps a
 
 - [ ] 8a. Design of the inside: components, file formats, technology of the web page (DESIGN, sections 5, 8, 11). This needs decisions first.
 - [ ] 8b. HTTP API and the file storage (DESIGN, sections 6.1, 8).
-- [ ] 8c. Review web page (DESIGN, section 6.2).
+- [ ] 8c. Review web page (DESIGN, section 6.1.2).
 - [ ] 8d. `compose.yaml` and `update.sh` (DESIGN, section 9).
 
 ## Open issues
