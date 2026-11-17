@@ -70,7 +70,7 @@ HTTP on SERVICE_HOST (`127.0.0.1`), port SERVICE_PORT (38446). No authentication
 | `POST /identities/{id}/merge` | Body: `other` (identity ID). Moves the samples and fingerprints of `other` into this identity and deletes `other`. |
 | `DELETE /identities/{id}` | Deletes the identity with its files. |
 | `GET /` | The review web page (section 6.1.2). |
-| Errors | `400` for a bad request, `404` for an unknown identity or sample. |
+| Errors | `400` for a bad request, `404` for an unknown identity or sample, `500` when the service cannot write the files of an identity. A write that fails changes no file of the identity. |
 
 Rules:
 
