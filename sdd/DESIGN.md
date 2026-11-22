@@ -118,7 +118,8 @@ sequenceDiagram
 
 ## 9. Deployment
 
-- One Docker container on nuc15, with the host network.
+- The target environment: ASUS NUC 15 Pro+, Intel Core Ultra 5 225H, 32 GB, Ubuntu Server 26.04 LTS, Docker Engine with the rootful daemon.
+- One Docker container on the target host, with the host network.
 - `compose.yaml` of this project defines the container, with the restart policy `unless-stopped`.
 - The image holds the code. `update.sh` on the host pulls, builds and starts the container.
 
