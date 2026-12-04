@@ -2,7 +2,7 @@
 
 This project uses the service variant of the SDD process. Section 6 defines the required behaviour of the service.
 
-Not implemented: this document is the design before the implementation. It defines only the API and the data rules. The inside of the service is not designed yet.
+Not implemented: this document is the design before the implementation. It defines only the API and the data rules. The inside of the service is not designed yet. The open work is in the [GitHub issues](https://github.com/npstash/gustaw_persona_db/issues).
 
 ## 1. Overview
 
@@ -129,9 +129,9 @@ The decisions are in [ADL.md](ADL.md). This project has no ADR.
 
 ## 11. Open issues
 
-- **MISSING:** the components, the file formats, the technology of the web page.
-- **MISSING:** the match rule and the default of MATCH_THRESHOLD. They depend on the speaker model, which is not selected yet.
-- After a change of the speaker model, the stored fingerprints do not match new ones. A new fingerprint for each stored sample needs the audio service. This is not designed.
+- **MISSING:** the components, the file formats, the technology of the web page ([#1](https://github.com/npstash/gustaw_persona_db/issues/1)).
+- **MISSING:** the match rule and the default of MATCH_THRESHOLD. They depend on the speaker model, which is not selected yet ([#5](https://github.com/npstash/gustaw_persona_db/issues/5)).
+- After a change of the speaker model, the stored fingerprints do not match new ones. A new fingerprint for each stored sample needs the audio service. This is not designed ([#6](https://github.com/npstash/gustaw_persona_db/issues/6)).
 
 ## 12. Default values
 
