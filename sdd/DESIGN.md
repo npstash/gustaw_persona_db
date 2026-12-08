@@ -48,7 +48,7 @@ flowchart TD
 
 ## 5. Components (C4 level 3)
 
-**MISSING:** the components are not designed yet.
+**MISSING:** the components are not designed yet ([#1](https://github.com/npstash/gustaw_persona_db/issues/1)).
 
 ## 6. Interfaces
 
@@ -90,7 +90,7 @@ Rules:
 
 ### 6.2 Component interfaces
 
-**MISSING:** the components are not designed yet (section 5).
+**MISSING:** the components are not designed yet (section 5, [#1](https://github.com/npstash/gustaw_persona_db/issues/1)).
 
 ## 7. Key flows
 
@@ -114,7 +114,7 @@ sequenceDiagram
 - One folder for each identity in the data folder.
 - The folder holds the metadata, each fingerprint with the ID of its model, and each voice sample.
 - A write changes only the files of one identity.
-- **MISSING:** the file formats.
+- **MISSING:** the file formats ([#1](https://github.com/npstash/gustaw_persona_db/issues/1)).
 
 ## 9. Deployment
 
@@ -137,7 +137,7 @@ The decisions are in [ADL.md](ADL.md). This project has no ADR.
 
 | Name | Default | Unit | Configuration key | Meaning |
 | --- | --- | --- | --- | --- |
-| SERVICE_HOST | `127.0.0.1` | — | **MISSING** | Address that the service listens on |
-| SERVICE_PORT | 38446 | — | **MISSING** | Port of the service |
-| MATCH_THRESHOLD | **MISSING** | — | **MISSING** | Minimum score of a match |
-| MAX_SAMPLES | 5 | samples | **MISSING** | Maximum number of samples of one identity |
+| SERVICE_HOST | `127.0.0.1` | — | **MISSING** ([#7](https://github.com/npstash/gustaw_persona_db/issues/7)) | Address that the service listens on |
+| SERVICE_PORT | 38446 | — | **MISSING** ([#7](https://github.com/npstash/gustaw_persona_db/issues/7)) | Port of the service |
+| MATCH_THRESHOLD | **MISSING** ([#5](https://github.com/npstash/gustaw_persona_db/issues/5)) | — | **MISSING** ([#7](https://github.com/npstash/gustaw_persona_db/issues/7)) | Minimum score of a match |
+| MAX_SAMPLES | 5 | samples | **MISSING** ([#7](https://github.com/npstash/gustaw_persona_db/issues/7)) | Maximum number of samples of one identity |
